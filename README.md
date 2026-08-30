@@ -1,0 +1,2 @@
+# buddhist
+Frontend Mindfulness Paradox
